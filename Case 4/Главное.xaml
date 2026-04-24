@@ -14,7 +14,7 @@
             <TabItem Header="Посылки">
                 <StackPanel>
 
-                    <DataGrid x:Name="ParcelGrid" AutoGenerateColumns="False" Margin="5">
+                    <DataGrid x:Name="ParcelGrid" ItemsSource="{Binding Parcels}" AutoGenerateColumns="False" Margin="5">
 
                         <DataGrid.Columns>
                             <DataGridTextColumn Header="Отправитель" Binding="{Binding Sender}" />
@@ -47,7 +47,7 @@
 
             
             <TabItem Header="Филиалы">
-                <DataGrid x:Name="BranchGrid" AutoGenerateColumns="True" Margin="5"/>
+                <DataGrid x:Name="BranchGrid" ItemsSource="{Binding Branches}"  AutoGenerateColumns="True" Margin="5"/>
             </TabItem>
 
         </TabControl>

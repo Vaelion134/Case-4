@@ -21,9 +21,7 @@ namespace Case_4
     /// </summary>
     public partial class Главное : Window
     {
-        public ObservableCollection<Parcel> Parcels { get; set; }
-        public ObservableCollection<Branch> Branches { get; set; }
-        public ObservableCollection<string> StatusList { get; set; }
+       
 
         public Главное()
         {
@@ -72,6 +70,10 @@ namespace Case_4
                 new Детали(parcel).ShowDialog();
             }
         }
+        public ObservableCollection<Parcel> Parcels { get; set; }
+        public ObservableCollection<Branch> Branches { get; set; }
+        public ObservableCollection<string> StatusList { get; set; }
+
     }
 }
 
